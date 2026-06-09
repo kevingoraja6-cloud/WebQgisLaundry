@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "laundry",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 1, "nama_laundry": "laundry Bersih", "alamat": "Jl.Dr.Mansyur", "jenis_laundry": "Cuci Kering", "jam_buka": "08.00", "jam_tutup": "17.00", "harga_per_kg": 5000, "status": 122 }, "geometry": { "type": "Point", "coordinates": [ 98.650007138848679, 3.567128285422032 ] } },
+{ "type": "Feature", "properties": { "fid": 2, "nama_laundry": "laundry_hebat", "alamat": "jl.dr.masnyur", "jenis_laundry": "cuci lipat", "jam_buka": "07.00", "jam_tutup": "20.00", "harga_per_kg": 6000, "status": 122 }, "geometry": { "type": "Point", "coordinates": [ 98.644979118641388, 3.567270850151381 ] } }
+]
+}
